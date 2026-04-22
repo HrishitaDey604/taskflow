@@ -1,0 +1,198 @@
+/* --------- GLOBAL --------- */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Jost", sans-serif;
+}
+
+body {
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* --------- CONTAINER --------- */
+
+.container {
+    width: 95%;
+    max-width: 1200px;
+}
+
+.todo-app {
+    background: white;
+    padding: 30px;
+    border-radius: 20px;
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.2);
+}
+
+.todo-app h1 {
+    font-family: 'Poppins', sans-serif;
+    font-size: 32px;
+    font-weight: 600;
+    letter-spacing: 1px;
+    color: #333;
+}
+/* --------- STATS --------- */
+
+.stat-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+#progressbar {
+    width: 250px;
+    height: 8px;
+    background: #eee;
+    border-radius: 10px;
+    overflow: hidden;
+    margin-top: 5px;
+}
+
+#progress {
+    height: 100%;
+    width: 0%;
+    background: #667eea;
+    transition: 0.3s ease;
+}
+
+.stats-number {
+    font-weight: bold;
+    font-size: 18px;
+}
+
+/* --------- INPUT --------- */
+
+.input-area {
+    display: flex;
+    margin-bottom: 25px;
+}
+
+#task-input {
+    flex: 1;
+    padding: 12px;
+    border-radius: 10px 0 0 10px;
+    border: 1px solid #ddd;
+    outline: none;
+    font-size: 14px;
+}
+
+#add-task-btn {
+    padding: 12px 18px;
+    border: none;
+    background: #667eea;
+    color: white;
+    border-radius: 0 10px 10px 0;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+#add-task-btn:hover {
+    background: #5a67d8;
+}
+
+/* --------- BOARD --------- */
+
+.board {
+    display: flex;
+    gap: 20px;
+}
+
+.column {
+    flex: 1;
+    background: #f8f9ff;
+    padding: 15px;
+    border-radius: 15px;
+    min-height: 300px;
+    display: flex;
+    flex-direction: column;
+}
+
+.column h3 {
+    text-align: center;
+    margin-bottom: 15px;
+    color: #444;
+}
+
+/* --------- TASKS --------- */
+
+.task-list {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.task {
+    background: white;
+    padding: 12px;
+    border-radius: 10px;
+    box-shadow: 0 5px 10px rgba(0, 0, 0, 0.05);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    transition: 0.2s;
+}
+
+.task:hover {
+    transform: translateY(-2px);
+}
+
+.task span {
+    font-size: 14px;
+    color: #333;
+}
+
+/* --------- TASK BUTTONS --------- */
+
+.task-buttons {
+    display: flex;
+    gap: 8px;
+}
+
+.move-btn,
+.delete-btn {
+    border: none;
+    padding: 6px 8px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 12px;
+}
+
+.move-btn {
+    background: #667eea;
+    color: white;
+}
+
+.move-btn:hover {
+    background: #5a67d8;
+}
+
+.delete-btn {
+    background: #ff4d4d;
+    color: white;
+}
+
+.delete-btn:hover {
+    background: #e63946;
+}
+
+/* --------- EMPTY IMAGE --------- */
+
+.empty-image {
+    width: 200px;
+    margin: 30px auto 0;
+    display: none;
+}
+
+/* --------- RESPONSIVE --------- */
+
+@media (max-width: 900px) {
+    .board {
+        flex-direction: column;
+    }
+}
